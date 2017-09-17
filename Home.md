@@ -16,7 +16,7 @@ Welcome to the mob-programming wiki!
   
 
 ## 2. 1周目
-* [replt.it](https://repl.it/)を使って細かいことを気にせず、まず体験する
+* [replt.it](https://repl.it/)や[paiza.io](https://paiza.io/)あたりを使って細かいことを気にせず、まず体験する
 * お題・言語⇒その場で決める
 * 6～7分でドライバー交代する
 * 中林はファシリテータやります
