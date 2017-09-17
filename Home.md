@@ -6,7 +6,12 @@ Welcome to the mob-programming wiki!
 
 モブプログラミングは、2012年頃にHunter社で取り組みが始まり、Woody Zuill氏らがAgile2014 Conferenceで紹介しました。  
 実際にモブプログラミングをしている様子:  
-* https://www.youtube.com/watch?v=p_pvslS4gEI  
+* https://www.youtube.com/watch?v=p_pvslS4gEI
+
+参考サイト:  
+* [モブプログラミング - Woody Zuill氏とのインタビュー](https://www.infoq.com/jp/news/2016/08/mob-programming-zuill)
+* [モブプログラミングという働き方](https://speakerdeck.com/player/7b1590a56567411c8873cbb8ccd48bb4#)
+  
 
 ## 2. 1周目
 * [replt.it](https://repl.it/)を使って細かいことを気にせず、まず体験する
