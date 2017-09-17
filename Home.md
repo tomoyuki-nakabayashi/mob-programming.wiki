@@ -2,6 +2,8 @@ Welcome to the mob-programming wiki!
 
 # 今日やること
 
+たぶん、3時間くらい。
+
 ## 1.  mob programmingの紹介
 
 モブプログラミングは、2012年頃にHunter社で取り組みが始まり、Woody Zuill氏らがAgile2014 Conferenceで紹介しました。  
@@ -19,6 +21,7 @@ Welcome to the mob-programming wiki!
 * 6～7分でドライバー交代する
 * 中林はファシリテータやります
 * ドライバー交代は時間で区切る（mobsterというツールを使う）
+* 全員が2回ドライバーやったら終了する
 
 ## 3. YWTで振り返り
 
@@ -35,6 +38,7 @@ Welcome to the mob-programming wiki!
 * 同じお題をやる場合でもコードは一旦捨てる
 * テスト駆動開発（TDD）でやる
 * 中林も参加する
+* 全員が2回ドライバーをやる or タイムアップで終了する
 
 ## 6. YWTで振り返り
 
