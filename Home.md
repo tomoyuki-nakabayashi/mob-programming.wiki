@@ -1,8 +1,16 @@
 Welcome to the mob-programming wiki!
 
-# 今日やること
+# スケジュール
 
-たぶん、3時間くらい。
+|時間|内容|
+|--|--|
+|14:00 - 14:10|前説|
+|14:10 - 15:10|1週目| 
+|15:10 - 15:20|中間振り返り|
+|15:20 - 15:30|休憩|
+|15:30 - 15:40|TDD説明|
+|15:40 - 16:50|2週目|
+|16:50 - 17:00|振り返り|
 
 ## 1.  mob programmingの紹介
 
@@ -35,7 +43,7 @@ Welcome to the mob-programming wiki!
 
 ## 5. テスト駆動開発（TDD）の説明
 
-t_wadaさんのスライド:
+t_wadaさんのスライド:  
 https://www.slideshare.net/t_wada/jasst-2014-hokkaidotwadatdd  
 http://gihyo.jp/dev/serial/01/tdd  
 
